@@ -1,5 +1,7 @@
 # ShipFix Studio — AI App Rescue & AI Workflow Integrated Web App
 
+[**Visit live website ↗**](https://shipfix-ai-workflow.vercel.app)
+
 Built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS** to showcase prototype rescue engineering (Lovable, Bolt.new, Cursor) and live AI workflow automation.
 
 ## Key Features
